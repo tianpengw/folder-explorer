@@ -77,16 +77,6 @@ npm start          # 启动已构建版本（electron-vite preview）
 - `release/FolderExplorer-1.0.0-portable.exe` — 免安装，可直接复制到其他 Windows x64 电脑运行。
 - `release/FolderExplorer-1.0.0-setup.exe` — 单用户 NSIS 安装包，`perMachine: false`、`allowElevation: false`，不要求管理员权限。
 
-> 开源发布时请把这两个 exe 上传到 **GitHub Releases**，仓库里只保留
-> `release/SHA256SUMS.txt`（exe 分别约 112 MB / 123 MB，超过 GitHub 单文件 100 MB 限制，不能直接提交）。
-
-当前构建 SHA-256（也可查看 [release/SHA256SUMS.txt](release/SHA256SUMS.txt)）：
-
-```text
-portable  BB9E910075B7EC5F16036F43693BA2AAA2DAB9AA8098F56B91EDBD80304E1B72
-installer E9BA6351D84D792D6DAADAD511C1BB3CD2A4418D8CCF00C2AA384FE014C75F9E
-```
-
 重新打包：
 
 ```powershell
@@ -119,7 +109,7 @@ npm run package:win
 - **没有任何 HKLM 写入**，没有服务、计划任务、文件关联或 URL 协议注册；安装版的注册表项全部在 HKCU（当前用户）。
 - 如果要求「零注册表、零安装目录」，只分发**便携版**即可；安装版写 HKCU 卸载项是 Windows「应用和功能」显示/卸载该应用所必需的。
 - 用户数据目录可以用 `--user-data-dir=<路径>` 重定向；删除 `%APPDATA%\folder-explorer` 会同时清掉主题、Pin 与布局（卸载默认保留该目录，`deleteAppDataOnUninstall` 当前为 `false`）。
-- 如果不想让安装版创建桌面快捷方式，可在 `package.json` 的 `build` 里设置 `"createDesktopShortcut": false` 后重新打包（本轮未改）。
+- 如果不想让安装版创建桌面快捷方式，可在 `package.json` 的 `build` 里设置 `"createDesktopShortcut": false` 后重新打包。
 
 ## 使用方式
 
