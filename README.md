@@ -2,8 +2,6 @@
 
 严格只读的本地文件树浏览与预览工具。使用 Electron + React + TypeScript 实现，渲染进程不直接接触 Node 文件系统，所有文件访问经 `contextBridge` + IPC 白名单进入主进程，并且只使用读取类 API。
 
-Author by **Tianpeng Wang**
-
 ![浅色工作区](docs/screenshots/light-workspace.png)
 
 真实 Electron 窗口（含系统标题栏）：[浅色](docs/screenshots/native-window.png) · [暗色](docs/screenshots/native-window-dark.png)
@@ -224,7 +222,7 @@ release/                Windows portable / NSIS 产物
 
 ## 作者
 
-Author by **Tianpeng Wang**
+Author by **tianpengw**
 
 ## 许可证
 
