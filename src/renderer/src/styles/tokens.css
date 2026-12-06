@@ -1,0 +1,217 @@
+:root {
+  --bg-window: #f5f5f7;
+  --bg-sidebar: rgba(246, 246, 248, 0.82);
+  --bg-content: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-hover: rgba(0, 0, 0, 0.04);
+  --bg-selected: rgba(0, 122, 255, 0.12);
+  --text-primary: #1d1d1f;
+  --text-secondary: #6e6e73;
+  /* Slightly darker than the reference value to keep 11px auxiliary text at AA. */
+  --text-tertiary: #74747a;
+  --separator: rgba(60, 60, 67, 0.12);
+  --accent: #007aff;
+  --danger: #ff3b30;
+  --warning: #ff9500;
+  --success: #34c759;
+  --shadow-panel: 0 12px 32px rgba(0, 0, 0, 0.16), 0 2px 8px rgba(0, 0, 0, 0.08);
+  --radius-s: 8px;
+  --radius-m: 12px;
+  --radius-l: 18px;
+  --radius-pill: 999px;
+
+  --bg-toolbar: rgba(255, 255, 255, 0.76);
+  --bg-sidebar-solid: #f2f2f5;
+  --bg-sunken: #ececf0;
+  --bg-input: rgba(255, 255, 255, 0.88);
+  --bg-segment: rgba(120, 120, 128, 0.12);
+  --bg-segment-active: #ffffff;
+  --bg-preview: #ffffff;
+  --bg-preview-header: rgba(250, 250, 252, 0.82);
+  --bg-code: #f7f7f9;
+  --bg-table-head: #f2f2f5;
+  --bg-table-stripe: rgba(0, 0, 0, 0.018);
+  --bg-toast: #1d1d1f;
+  --bg-dialog: #ffffff;
+  --bg-menu: rgba(255, 255, 255, 0.96);
+  --bg-overlay: rgba(0, 0, 0, 0.22);
+  --bg-row-error: rgba(255, 59, 48, 0.06);
+  --bg-filter-active: rgba(0, 122, 255, 0.1);
+  --bg-badge: rgba(120, 120, 128, 0.12);
+
+  --text-on-accent: #ffffff;
+  --text-on-toast: #f5f5f7;
+  --text-danger: #c81e1e;
+  --text-warning: #8a5600;
+  --text-success: #1f7a33;
+  --text-link: #0062cc;
+
+  --accent-strong: #0062cc;
+  --accent-strong-hover: #0057b8;
+  --accent-soft: rgba(0, 122, 255, 0.14);
+  --accent-soft-hover: rgba(0, 122, 255, 0.2);
+  --danger-soft: rgba(255, 59, 48, 0.12);
+  --warning-soft: rgba(255, 149, 0, 0.14);
+  --success-soft: rgba(52, 199, 89, 0.14);
+
+  --focus-ring: #007aff;
+  --focus-ring-offset: #ffffff;
+  --glass-border: rgba(255, 255, 255, 0.72);
+  --glass-highlight: rgba(255, 255, 255, 0.55);
+  --scrollbar-thumb: rgba(60, 60, 67, 0.24);
+  --scrollbar-thumb-hover: rgba(60, 60, 67, 0.38);
+  --drop-line: rgba(0, 122, 255, 0.55);
+
+  --shadow-popover: 0 10px 30px rgba(0, 0, 0, 0.15), 0 2px 6px rgba(0, 0, 0, 0.08);
+  --shadow-dialog: 0 24px 70px rgba(0, 0, 0, 0.24), 0 4px 16px rgba(0, 0, 0, 0.1);
+  --shadow-toast: 0 10px 28px rgba(0, 0, 0, 0.24);
+  --shadow-row-selected: inset 0 0 0 1px rgba(0, 122, 255, 0.12);
+  --shadow-control: 0 1px 2px rgba(0, 0, 0, 0.08);
+  --shadow-segment: 0 1px 2px rgba(0, 0, 0, 0.08);
+  --bg-pdf-page: #ffffff;
+
+  --font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display",
+    "Helvetica Neue", "Segoe UI", "Microsoft YaHei", sans-serif;
+  --font-mono: "Cascadia Code", "SFMono-Regular", "Consolas", "Liberation Mono",
+    "Menlo", monospace;
+
+  --font-xs: 11px;
+  --font-sm: 12px;
+  --font-base: 13px;
+  --font-md: 14px;
+  --font-lg: 15px;
+  --font-xl: 17px;
+  --font-title: 20px;
+
+  --line-tight: 1.25;
+  --line-normal: 1.45;
+  --line-relaxed: 1.6;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  --border-width: 1px;
+  --tree-row-height: 28px;
+  --tree-header-height: 28px;
+  --control-height: 28px;
+  --control-height-lg: 32px;
+  --topbar-height: 52px;
+  --layoutbar-height: 40px;
+  --pane-toolbar-height: 72px;
+  --pane-header-height: 48px;
+  --pin-sidebar-width: 220px;
+  --pin-sidebar-collapsed-width: 44px;
+  --pane-min-width: 280px;
+  --preview-min-width: 360px;
+  --preview-min-height: 240px;
+  --preview-header-height: 48px;
+  --indent-per-level: 16px;
+  --column-type-width: 88px;
+  --column-size-width: 80px;
+  --column-modified-width: 128px;
+  --column-flags-width: 76px;
+  --column-actions-width: 52px;
+  --icon-size: 16px;
+  --icon-size-lg: 20px;
+
+  --duration-fast: 120ms;
+  --duration-base: 170ms;
+  --duration-slow: 240ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --z-tree-header: 2;
+  --z-toolbar: 10;
+  --z-popover: 40;
+  --z-menu: 60;
+  --z-preview: 70;
+  --z-dialog: 90;
+  --z-toast: 100;
+
+  --backdrop-blur: blur(20px) saturate(180%);
+}
+
+[data-theme='dark'] {
+  --bg-window: #1c1c1e;
+  --bg-sidebar: rgba(28, 28, 30, 0.82);
+  --bg-content: #1c1c1e;
+  --bg-elevated: #2c2c2e;
+  --bg-hover: rgba(255, 255, 255, 0.06);
+  --bg-selected: rgba(10, 132, 255, 0.24);
+  --text-primary: #f5f5f7;
+  --text-secondary: #aeaeb2;
+  --text-tertiary: #8e8e93;
+  --separator: rgba(84, 84, 88, 0.65);
+  --accent: #0a84ff;
+  --danger: #ff453a;
+  --warning: #ff9f0a;
+  --success: #30d158;
+  --shadow-panel: 0 12px 32px rgba(0, 0, 0, 0.55), 0 2px 8px rgba(0, 0, 0, 0.35);
+  --radius-s: 8px;
+  --radius-m: 12px;
+  --radius-l: 18px;
+  --radius-pill: 999px;
+
+  --bg-toolbar: rgba(28, 28, 30, 0.76);
+  --bg-sidebar-solid: #232325;
+  --bg-sunken: #242426;
+  --bg-input: rgba(44, 44, 46, 0.88);
+  --bg-segment: rgba(120, 120, 128, 0.24);
+  --bg-segment-active: #3a3a3c;
+  --bg-preview: #1c1c1e;
+  --bg-preview-header: rgba(44, 44, 46, 0.82);
+  --bg-code: #242426;
+  --bg-table-head: #2c2c2e;
+  --bg-table-stripe: rgba(255, 255, 255, 0.025);
+  --bg-toast: #f5f5f7;
+  --bg-dialog: #2c2c2e;
+  --bg-menu: rgba(44, 44, 46, 0.97);
+  --bg-overlay: rgba(0, 0, 0, 0.5);
+  --bg-row-error: rgba(255, 69, 58, 0.1);
+  --bg-filter-active: rgba(10, 132, 255, 0.18);
+  --bg-badge: rgba(120, 120, 128, 0.24);
+
+  --text-on-accent: #ffffff;
+  --text-on-toast: #1d1d1f;
+  --text-danger: #ff8a80;
+  --text-warning: #ffc266;
+  --text-success: #72e08b;
+  --text-link: #6cb6ff;
+
+  --accent-strong: #0b63c6;
+  --accent-strong-hover: #0a58b0;
+  --accent-soft: rgba(10, 132, 255, 0.2);
+  --accent-soft-hover: rgba(10, 132, 255, 0.28);
+  --danger-soft: rgba(255, 69, 58, 0.18);
+  --warning-soft: rgba(255, 159, 10, 0.18);
+  --success-soft: rgba(48, 209, 88, 0.18);
+
+  --focus-ring: #0a84ff;
+  --focus-ring-offset: #1c1c1e;
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-highlight: rgba(255, 255, 255, 0.08);
+  --scrollbar-thumb: rgba(255, 255, 255, 0.22);
+  --scrollbar-thumb-hover: rgba(255, 255, 255, 0.36);
+  --drop-line: rgba(10, 132, 255, 0.7);
+
+  --shadow-popover: 0 10px 30px rgba(0, 0, 0, 0.5), 0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-dialog: 0 24px 70px rgba(0, 0, 0, 0.65), 0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-toast: 0 10px 28px rgba(0, 0, 0, 0.5);
+  --shadow-row-selected: inset 0 0 0 1px rgba(10, 132, 255, 0.22);
+  --shadow-control: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --shadow-segment: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --bg-pdf-page: #ffffff;
+}

@@ -1,0 +1,30 @@
+node_modules/
+out/
+release/*
+!release/SHA256SUMS.txt
+.tmp/
+.npm-cache/
+.npm-cache-logs/
+.electron-cache/
+.vite/
+test/tmp/
+test/fixtures/generated/
+test/e2e/.profile/
+*.log
+
+# local secrets / environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

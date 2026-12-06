@@ -1,0 +1,82 @@
+{
+  "name": "folder-explorer",
+  "version": "1.0.0",
+  "description": "A strictly read-only local file tree browser and previewer.",
+  "main": "./out/main/index.js",
+  "author": "Tianpeng Wang",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "electron-vite dev",
+    "start": "electron-vite preview",
+    "build": "electron-vite build",
+    "typecheck:node": "tsc --noEmit -p tsconfig.node.json",
+    "typecheck:web": "tsc --noEmit -p tsconfig.web.json",
+    "typecheck": "npm run typecheck:node && npm run typecheck:web",
+    "test": "vitest run",
+    "test:e2e": "node test/e2e/smoke.mjs",
+    "package:portable": "npm run build && electron-builder --win portable",
+    "package:installer": "npm run build && electron-builder --win nsis",
+    "package:win": "npm run build && electron-builder --win portable nsis"
+  },
+  "dependencies": {
+    "chardet": "^2.2.0",
+    "fast-xml-parser": "^5.12.1",
+    "iconv-lite": "^0.7.3",
+    "jszip": "^3.10.2",
+    "koffi": "^3.4.0"
+  },
+  "devDependencies": {
+    "@tanstack/react-virtual": "^3.14.32",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "lucide-react": "^1.88.0",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "build": {
+    "appId": "local.folderexplorer.app",
+    "productName": "Folder Explorer",
+    "copyright": "Copyright © 2026 Tianpeng Wang",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "out/**/*",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "node_modules/koffi/**/*"
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        "portable",
+        "nsis"
+      ],
+      "artifactName": "FolderExplorer-${version}-${arch}.${ext}",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "portable": {
+      "artifactName": "FolderExplorer-${version}-portable.${ext}",
+      "requestExecutionLevel": "user"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "allowElevation": false,
+      "artifactName": "FolderExplorer-${version}-setup.${ext}",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}
