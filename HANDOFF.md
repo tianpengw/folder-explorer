@@ -68,7 +68,9 @@ icacls "C:\path\to\Folder Explorer\node_modules\electron\dist" /setintegrityleve
 - **便携版**：不写注册表/安装目录；`%TEMP%` 解压后清理。
 - **安装版**：写 `%LOCALAPPDATA%\Programs\folder-explorer`、快捷方式，以及 HKCU 两项（`Software\1414f36e-...`、`...\Uninstall\1414f36e-...`），卸载时删除；无 HKLM、服务、计划任务、文件关联/协议。
 
-### 3.6 第七轮：交互增强（2026-12-06 下午）| 需求 | 实现 |
+### 3.6 第七轮：交互增强（2026-12-06 下午）
+
+| 需求 | 实现 |
 | --- | --- |
 | 包含筛选 | `PanePersistedState.includeText`；`filters.ts` 增加包含逻辑（只过滤文件，文件夹保留用于导航）；工具栏筛选面板改为「包含/排除」两行，共用大小写开关 |
 | 网格固定 2×2 | `PaneArea` 显式 `grid-template-columns/rows`（3–4 栏 2×2；3 栏最后一行跨两列），修复最大化时 auto-fit 变成 4 列的问题 |
